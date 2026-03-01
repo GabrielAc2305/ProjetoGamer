@@ -8,7 +8,7 @@ O objetivo é aplicar conhecimentos de HTML5, CSS e JavaScript em um projeto mod
 
 # 🧩 Estrutura da Página
 
-# Home
+# 🎮 Home
 
 <img width="1900" height="921" alt="Capturar" src="https://github.com/user-attachments/assets/473bb358-4c30-4801-80bb-dd71fa6377e8" />
 
@@ -26,8 +26,8 @@ O objetivo é aplicar conhecimentos de HTML5, CSS e JavaScript em um projeto mod
 <img width="1904" height="675" alt="Capturarcomunidade" src="https://github.com/user-attachments/assets/7891b845-5d39-4809-941d-f8ffefb6aba3" />
 
  # 🎮  Contato
- 
- <img width="1904" height="675" alt="Capturarcomunidade" src="https://github.com/user-attachments/assets/bf785a67-e93e-434e-8c69-9c4622b7174b" />
+ <img width="1892" height="759" alt="Capturarcontato" src="https://github.com/user-attachments/assets/dba8c9d8-67be-418e-b459-e1dbebf1d578" />
+
  
 # 🛠️ TECNOLOGIAS UTILIZADAS
 
@@ -49,8 +49,8 @@ O objetivo é aplicar conhecimentos de HTML5, CSS e JavaScript em um projeto mod
 
 <img width="357" height="279" alt="CapturarCodigos" src="https://github.com/user-attachments/assets/8454805b-9556-4450-abb6-154c34393eae" />
 
-🎯Desenvolvedores
+# 🎯Desenvolvedores
 
-🎯Aldrey Franciele,Gabriel Accadrolli
+## 🎯Aldrey Franciele,Gabriel Accadrolli
 
-🎯Contato: aldreyFranciele@gmail.com,bielaccadrollifarias@gmail.com
+## 🎯Contato: aldreyFranciele@gmail.com,bielaccadrollifarias@gmail.com
