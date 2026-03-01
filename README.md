@@ -3,7 +3,7 @@
 PixelForge Studios é um estúdio indie fictício criado para fins educacionais.
 Este projeto simula o site oficial do estúdio, apresentando jogos, trailer promocional, comentários da comunidade e um canal de contato.
 
-O objetivo é aplicar conhecimentos de HTML5, CSS e JavaScript em um projeto moderno, responsivo e imersivo, com identidade visual voltada ao universo game
+O objetivo é aplicar conhecimentos de HTML, CSS e JavaScript em um projeto moderno, responsivo e imersivo, com identidade visual voltada ao universo game
 
 
 # 🧩 Estrutura da Página
